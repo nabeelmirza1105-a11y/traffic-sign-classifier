@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.vscode/
+.DS_Store
+gtsrb/
+*.h5
+*.keras
